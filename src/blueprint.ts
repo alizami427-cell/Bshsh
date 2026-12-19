@@ -1,0 +1,39 @@
+// AUTO-GENERATED oleh `reverse` (kinetic-mograph-master v4.2) dari "Alang_video_no_watermark.mp4". Jangan edit tangan; jalankan ulang bila referensi berubah.
+// Letakkan di src/ bersama mograph_kit.tsx. Semua nilai adalah PERKIRAAN hasil ukur otomatis.
+import {CamMove, EZ} from './mograph_kit';
+
+export const FPS = 30;
+export const TOTAL_FRAMES = 1080;
+/** Area konten referensi (px) setelah crop letterbox. */
+export const REF_SIZE = {w: 576, h: 580};
+export const BEATS: number[] = [3, 10, 22, 35, 48, 55, 65, 79, 91, 103, 123, 136, 146, 159, 172, 189, 204, 215, 227, 233, 241, 265, 271, 298, 306, 317, 327, 339, 352, 370, 395, 408, 429, 439, 451, 458, 464, 477, 495, 526, 532, 557, 564, 570, 581, 601, 613, 624, 631, 637, 651, 662, 669, 686, 692, 701, 713, 725, 750, 763, 780, 806, 826, 838, 856, 868, 874, 894, 900, 930, 962, 974, 1010, 1041];
+export const STRONG_BEATS: number[] = [3, 10, 22, 35, 48, 55, 65, 91, 103, 146, 651, 669, 962, 1010, 1041];
+export const SILENCES: [number, number][] = [[1047, 1079]];
+
+export type TransitionKind = 'start' | 'cut' | 'whip' | 'fade' | 'flash' | 'dissolve';
+export type SceneInfo = {
+  id: number; from: number; dur: number; transitionIn: TransitionKind; axis: string | null;
+  strength: 'awal' | 'kuat' | 'sedang' | 'lemah'; bg: string; accent: string | null; colors: string[];
+  mode: 'gelap' | 'sedang' | 'terang'; camera: string;
+};
+export const SCENES: SceneInfo[] = [{"id": 1, "from": 0, "dur": 49, "transitionIn": "start", "axis": null, "strength": "awal", "bg": "#08080a", "accent": null, "colors": ["#08080a", "#362e2b", "#5c5451", "#885d38"], "mode": "gelap", "camera": "zoom-in"}, {"id": 2, "from": 49, "dur": 131, "transitionIn": "cut", "axis": null, "strength": "lemah", "bg": "#1d1d1d", "accent": null, "colors": ["#1d1d1d", "#4a4d4c", "#706e63", "#8d8c8a"], "mode": "gelap", "camera": "zoom-in + rotasi/tilt + pan"}, {"id": 3, "from": 180, "dur": 50, "transitionIn": "dissolve", "axis": null, "strength": "sedang", "bg": "#000000", "accent": null, "colors": ["#000000", "#262527", "#797779", "#4e4d4f"], "mode": "gelap", "camera": "zoom-in + rotasi/tilt + pan"}, {"id": 4, "from": 230, "dur": 56, "transitionIn": "cut", "axis": null, "strength": "lemah", "bg": "#000102", "accent": "#0983fc", "colors": ["#000102", "#0983fc", "#1e242d", "#9cd5fc"], "mode": "gelap", "camera": "zoom-out + pan"}, {"id": 5, "from": 286, "dur": 104, "transitionIn": "dissolve", "axis": null, "strength": "kuat", "bg": "#fafafa", "accent": null, "colors": ["#fafafa", "#515254", "#c8cad0", "#2d5899"], "mode": "terang", "camera": "zoom-in + rotasi/tilt + pan"}, {"id": 6, "from": 390, "dur": 87, "transitionIn": "whip", "axis": "vertikal/garis", "strength": "kuat", "bg": "#1b121b", "accent": null, "colors": ["#1b121b", "#6a4648", "#906b6c", "#413336"], "mode": "gelap", "camera": "zoom-in + pan"}, {"id": 7, "from": 477, "dur": 56, "transitionIn": "dissolve", "axis": null, "strength": "kuat", "bg": "#fcfcfc", "accent": null, "colors": ["#fcfcfc", "#ced0d2", "#555555", "#838587"], "mode": "terang", "camera": "zoom-in + pan"}, {"id": 8, "from": 533, "dur": 26, "transitionIn": "dissolve", "axis": null, "strength": "lemah", "bg": "#f8f9fa", "accent": "#4888df", "colors": ["#f8f9fa", "#ced2d8", "#57595a", "#4888df"], "mode": "terang", "camera": "statis / drift halus"}, {"id": 9, "from": 559, "dur": 29, "transitionIn": "dissolve", "axis": null, "strength": "lemah", "bg": "#fafafc", "accent": "#1f8df5", "colors": ["#fafafc", "#c9d5e3", "#1f8df5", "#555858"], "mode": "terang", "camera": "zoom-out ringan"}, {"id": 10, "from": 588, "dur": 31, "transitionIn": "whip", "axis": "horizontal", "strength": "kuat", "bg": "#13131c", "accent": "#178bf6", "colors": ["#13131c", "#178bf6", "#25344d", "#747579"], "mode": "gelap", "camera": "zoom-out ringan + rotasi/tilt"}, {"id": 11, "from": 619, "dur": 52, "transitionIn": "dissolve", "axis": null, "strength": "sedang", "bg": "#12131c", "accent": "#0c82f9", "colors": ["#12131c", "#0c82f9", "#f9f9f9", "#353a48"], "mode": "gelap", "camera": "zoom-out ringan"}, {"id": 12, "from": 671, "dur": 24, "transitionIn": "whip", "axis": "horizontal", "strength": "sedang", "bg": "#0f1422", "accent": "#d31e49", "colors": ["#0f1422", "#f06f85", "#3c3b4c", "#d31e49"], "mode": "gelap", "camera": "zoom-in ringan + rotasi/tilt + pan"}, {"id": 13, "from": 695, "dur": 88, "transitionIn": "cut", "axis": null, "strength": "lemah", "bg": "#101525", "accent": "#a31c41", "colors": ["#101525", "#363e51", "#a55569", "#a31c41"], "mode": "gelap", "camera": "zoom-out + rotasi/tilt"}, {"id": 14, "from": 783, "dur": 98, "transitionIn": "dissolve", "axis": null, "strength": "lemah", "bg": "#19191c", "accent": null, "colors": ["#19191c", "#42403c", "#605f5d", "#807f7f"], "mode": "gelap", "camera": "zoom-in + rotasi/tilt + pan"}, {"id": 15, "from": 881, "dur": 199, "transitionIn": "cut", "axis": null, "strength": "lemah", "bg": "#0b0c14", "accent": null, "colors": ["#0b0c14", "#363b47", "#f6f8fa", "#63676f"], "mode": "gelap", "camera": "zoom-out"}];
+
+/**
+ * Perpindahan KONTEN pada layar per burst (s/e = frame relatif awal scene).
+ * dxw/dyh = fraksi lebar/tinggi, ds = selisih skala (1 -> 1+ds), dr = derajat CSS (searah jarum jam +).
+ * Pakai sebagai translate(x,y) scale(s) rotate(r) pada World Container (lihat BlueprintScaffold.tsx).
+ */
+export type CamMoveFrac = {s: number; e: number; dxw?: number; dyh?: number; ds?: number; dr?: number; ez: string};
+export const CAM_MOVES: Record<number, CamMoveFrac[]> = {"2": [{"s": 2, "e": 16, "dxw": 0.1257, "dyh": 0.0043, "ds": 0.1317, "dr": -5.58, "ez": "amMid"}, {"s": 22, "e": 43, "dxw": -0.1703, "dyh": 0.0219, "ds": -0.0066, "dr": -0.95, "ez": "amMid"}, {"s": 51, "e": 69, "dxw": 0.2109, "dyh": -0.1181, "ds": 0.0334, "dr": -2.31, "ez": "amMid"}, {"s": 77, "e": 103, "dxw": -0.1248, "dyh": 0.0154, "ds": 0.0055, "dr": -0.29, "ez": "amMid"}, {"s": 111, "e": 123, "dxw": -0.0976, "dyh": 0.0511, "ds": 0.1074, "dr": 2.0, "ez": "amSym"}], "4": [{"s": 5, "e": 25, "dxw": -0.2221, "dyh": -0.0801, "ds": -0.0482, "dr": 3.43, "ez": "amMid"}, {"s": 29, "e": 44, "dxw": 0.1034, "dyh": 0.0482, "ds": -0.2084, "dr": -2.3, "ez": "amMid"}], "5": [{"s": 42, "e": 97, "dxw": -0.2246, "dyh": 0.3539, "ds": 0.0677, "dr": 14.0, "ez": "amMid"}], "6": [{"s": 11, "e": 31, "dxw": 0.1036, "dyh": 0.0065, "ds": 0.2208, "dr": 0.2, "ez": "amMid"}, {"s": 39, "e": 73, "dxw": -0.1761, "dyh": -0.02, "ds": 0.0169, "dr": 0.65, "ez": "amMid"}, {"s": 73, "e": 83, "dxw": 0.0057, "dyh": 0.0012, "ds": -0.0525, "dr": 0.29, "ez": "amMid"}], "7": [{"s": 7, "e": 32, "dxw": 0.0279, "dyh": 0.2083, "ds": 0.4715, "dr": -0.42, "ez": "amMid"}, {"s": 32, "e": 42, "dxw": -0.2244, "dyh": -0.0589, "ds": -0.07, "dr": -0.34, "ez": "ultraWhip"}], "9": [{"s": 9, "e": 21, "dxw": -0.034, "dyh": 0.0132, "ds": -0.0744, "dr": 3.45, "ez": "ultraWhip"}], "10": [{"s": 7, "e": 17, "dxw": -0.0156, "dyh": -0.0447, "ds": -0.0872, "dr": -9.8, "ez": "ultraWhip"}], "12": [{"s": 9, "e": 21, "dxw": 0.0087, "dyh": -0.2322, "ds": 0.1273, "dr": -4.87, "ez": "amMid"}], "13": [{"s": 3, "e": 17, "dxw": 0.0098, "dyh": 0.0442, "ds": -0.0026, "dr": 2.42, "ez": "amMid"}, {"s": 22, "e": 41, "dxw": -0.0648, "dyh": -0.0705, "ds": -0.0246, "dr": 9.07, "ez": "amSym"}, {"s": 41, "e": 75, "dxw": 0.009, "dyh": 0.0295, "ds": -0.3331, "dr": -6.65, "ez": "amMid"}], "15": [{"s": 16, "e": 35, "dxw": -0.0001, "dyh": -0.0178, "ds": 0.1564, "dr": 0.1, "ez": "amMid"}, {"s": 74, "e": 93, "dxw": 0.0011, "dyh": 0.0073, "ds": -0.0788, "dr": -0.45, "ez": "amMid"}]};
+
+const EZMAP = EZ as unknown as Record<string, (t: number) => number>;
+export const toCamMoves = (sceneId: number, W: number, H: number): CamMove[] =>
+  (CAM_MOVES[sceneId] ?? []).map((m) => ({
+    s: m.s,
+    e: m.e,
+    dx: m.dxw !== undefined ? m.dxw * W : undefined,
+    dy: m.dyh !== undefined ? m.dyh * H : undefined,
+    ds: m.ds,
+    dr: m.dr,
+    ez: EZMAP[m.ez] ?? EZ.amMid,
+  }));

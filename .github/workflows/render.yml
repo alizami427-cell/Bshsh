@@ -1,0 +1,65 @@
+name: Render Video Remotion
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition_id:
+        description: "ID Composition yang mau dirender"
+        required: true
+        default: "DecemberRebuild"
+      audio_file:
+        description: "Path file audio yang digabungkan ke video"
+        required: true
+        default: "public/audio.mp3"
+      output_name:
+        description: "Nama file video hasil render (di dalam folder out/)"
+        required: true
+        default: "december.mp4"
+
+jobs:
+  render:
+    name: Render video
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil kode proyek
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install FFmpeg dan dependensi Python QA
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg python3-numpy python3-pil
+
+      - name: Install dependensi Node.js
+        run: pnpm install --frozen-lockfile
+
+      - name: Siapkan browser headless Remotion
+        run: pnpm exec remotion browser ensure
+
+      - name: Render video dan gabungkan audio
+        run: |
+          mkdir -p out
+          chmod +x tools/render_and_mux.sh
+          bash tools/render_and_mux.sh \
+            src/index.ts \
+            "${{ inputs.composition_id }}" \
+            "${{ inputs.audio_file }}" \
+            "out/${{ inputs.output_name }}"
+
+      - name: Upload hasil video
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-render-video
+          path: out/${{ inputs.output_name }}
+          retention-days: 7

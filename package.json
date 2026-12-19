@@ -1,0 +1,30 @@
+{
+  "name": "december-mograph",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "tsx src/mograph_kit.test.ts && python3 tools/test_qa_tools.py && python3 tools/test_reverse.py && python3 tools/test_rea.py",
+    "render": "bash tools/render_and_mux.sh src/index.ts DecemberRebuild public/audio.mp3 out/december.mp4",
+    "rea": "python3 tools/qa_and_audio_tools.py rea",
+    "qa:self": "python3 tools/qa_and_audio_tools.py selfcheck out/final.mp4 --beats src/beats.json --strips 5 --out out/selfcheck.md"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
